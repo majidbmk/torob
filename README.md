@@ -250,7 +250,7 @@ print(c.get_history(1))
 
 
 
-<a href='https://github.com/itsMajid-dev/torobot/blob/main/torobot_documentation.pdf'>more documentation</a>
+<a href='https://github.com/majidbmk/torob/blob/main/doc/torobot_documentation.pdf'>more documentation</a>
 
 
 
